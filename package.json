@@ -1,0 +1,14 @@
+{
+  "name": "void-language",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun index.js",
+    "dashboard": "bun dashboard/server.js",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "openai": "3.3.0",
+    "yaml": "^2.8.2"
+  }
+}
